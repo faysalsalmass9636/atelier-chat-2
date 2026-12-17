@@ -1,0 +1,8 @@
+{
+  "name": "Chat 2",
+  "description": "Chat 2 — generated with Atelier",
+  "target": "android_app",
+  "engine": "kotlin_jetpack_compose",
+  "applicationId": "com.atelier.generated.chat2",
+  "generatedBy": "Atelier"
+}
